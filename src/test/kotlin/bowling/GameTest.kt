@@ -1,5 +1,6 @@
 package bowling
 
+import com.study.bowling.Game
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
